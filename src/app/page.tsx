@@ -1,3 +1,4 @@
+import { LatestArticlesSection } from '@/components/seo/crawl-links'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, Bookmark, Building2, Compass, FileText, Image as ImageIcon, LayoutGrid, MapPin, ShieldCheck, Tag, User } from 'lucide-react'
@@ -329,7 +330,7 @@ function EditorialHome({ articlePosts, supportTasks }: { primaryTask?: EnabledTa
                   side.map((post) => (
                     <Link
                       key={post.id}
-                      href={`/articles/${post.slug}`}
+                      href={`/article/${post.slug}`}
                       className="group block border-b border-[rgba(84,120,255,0.12)] pb-5 last:border-b-0 last:pb-0"
                     >
                       <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#5478FF]">Story</p>
@@ -366,7 +367,7 @@ function EditorialHome({ articlePosts, supportTasks }: { primaryTask?: EnabledTa
                   {lead.summary || 'A full-length piece with the pacing of a magazine feature, not a feed card.'}
                 </p>
                 <Link
-                  href={`/articles/${lead.slug}`}
+                  href={`/article/${lead.slug}`}
                   className={`mt-10 inline-flex w-fit items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold ${tone.action}`}
                 >
                   Open the story
@@ -541,7 +542,7 @@ function CurationHome({ primaryTask, bookmarkPosts, profilePosts, articlePosts }
           </div>
           <div className="grid gap-4 md:grid-cols-3">
             {people.map((post) => (
-              <Link key={post.id} href="/articles" className={`rounded-[1.8rem] p-5 ${tone.soft}`}>
+              <Link key={post.id} href="/article" className={`rounded-[1.8rem] p-5 ${tone.soft}`}>
                 <div className="relative h-32 overflow-hidden rounded-[1.2rem]">
                   <ContentImage src={getPostImage(post)} alt={post.title} fill className="object-cover" />
                 </div>
@@ -627,6 +628,7 @@ export default async function HomePage() {
       {productKind === 'curation' ? (
         <CurationHome primaryTask={primaryTask} bookmarkPosts={bookmarkPosts} profilePosts={profilePosts} articlePosts={articlePosts} />
       ) : null}
+      <LatestArticlesSection />
       <Footer />
     </div>
   )
