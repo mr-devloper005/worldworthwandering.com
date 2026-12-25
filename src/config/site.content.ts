@@ -14,7 +14,7 @@ export const siteContent = {
       'We publish thoughtful travel writing and image-led field notes—ferry timetables, neighborhood walks, small mistakes, and the details that never make it onto a postcard.',
     primaryCta: {
       label: 'Read latest stories',
-      href: '/articles',
+      href: '/article',
     },
     secondaryCta: {
       label: 'Browse field photos',
@@ -60,7 +60,7 @@ export const siteContent = {
     ],
     primaryLink: {
       label: 'Open stories',
-      href: '/articles',
+      href: '/article',
     },
     secondaryLink: {
       label: 'See field photos',
@@ -128,7 +128,7 @@ export const taskIntroCopy: Record<
       'Use this section when you are looking for something specific; use stories when you want atmosphere and sequence.',
     ],
     links: [
-      { label: 'Travel stories', href: '/articles' },
+      { label: 'Travel stories', href: '/article' },
       { label: 'Field photos', href: '/image-sharing' },
       { label: 'Classifieds', href: '/classifieds' },
     ],
@@ -154,7 +154,7 @@ export const taskIntroCopy: Record<
       'Filter by category when you are in a hurry; follow links into longer articles when you want depth.',
     ],
     links: [
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'Listings', href: '/listings' },
       { label: 'Profiles', href: '/profile' },
     ],
@@ -167,7 +167,7 @@ export const taskIntroCopy: Record<
       'They pair naturally with our written pieces; many routes start as images before they become essays.',
     ],
     links: [
-      { label: 'Read stories', href: '/articles' },
+      { label: 'Read stories', href: '/article' },
       { label: 'Listings', href: '/listings' },
       { label: 'Classifieds', href: '/classifieds' },
     ],
@@ -180,7 +180,7 @@ export const taskIntroCopy: Record<
       'Jump from a profile into their latest story or photo set whenever you want more context.',
     ],
     links: [
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'Field photos', href: '/image-sharing' },
       { label: 'Listings', href: '/listings' },
     ],
@@ -193,7 +193,7 @@ export const taskIntroCopy: Record<
       'Use them as a launch pad into longer reading elsewhere on the site.',
     ],
     links: [
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'Listings', href: '/listings' },
       { label: 'PDFs', href: '/pdf' },
     ],
@@ -206,7 +206,7 @@ export const taskIntroCopy: Record<
       'Browse by category when you need something practical in a hurry.',
     ],
     links: [
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'Listings', href: '/listings' },
       { label: 'Profiles', href: '/profile' },
     ],
@@ -220,7 +220,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Listings', href: '/listings' },
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'PDFs', href: '/pdf' },
     ],
   },
@@ -232,7 +232,7 @@ export const taskIntroCopy: Record<
       'After commenting, keep exploring related stories from the same region or theme.',
     ],
     links: [
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'Listings', href: '/listings' },
       { label: 'Classifieds', href: '/classifieds' },
     ],
@@ -246,7 +246,7 @@ export const taskIntroCopy: Record<
     ],
     links: [
       { label: 'Listings', href: '/listings' },
-      { label: 'Stories', href: '/articles' },
+      { label: 'Stories', href: '/article' },
       { label: 'PDF library', href: '/pdf' },
     ],
   },

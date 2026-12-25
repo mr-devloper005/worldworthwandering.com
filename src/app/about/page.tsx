@@ -45,7 +45,7 @@ export default function AboutPage() {
               {SITE_CONFIG.name} is built for meaningful travel publishing: thoughtful stories, useful references, and image-led reporting in one calmer editorial product.
             </p>
             <div className="mt-7 flex flex-wrap gap-3">
-              <Link href="/articles" className="inline-flex items-center gap-2 rounded-full bg-[#111FA2] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#5478FF]">
+              <Link href="/article" className="inline-flex items-center gap-2 rounded-full bg-[#111FA2] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#5478FF]">
                 Read stories
                 <ArrowRight className="h-4 w-4" />
               </Link>
